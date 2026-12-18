@@ -24,7 +24,7 @@ Context Engineer • Generative AI Engineer • Machine Learning Engineer
 
 ### 👨‍💻 About Me
 
-I bring 12 years of experience working in highly regulated financial environments. I design, govern and operationalise enterprise data, analytics and AI capabilities that are scalable, secure, compliant and aligned with international best practice.
+I bring 12 years of experience working in highly regulated financial environments. I design, govern and operationalise enterprise data, analytics and AI capabilities that are scalable, secure and compliant.
 
 I turn complex business and regulatory requirements into secure, production-ready solutions that improve decision-making and deliver measurable business value.
 
