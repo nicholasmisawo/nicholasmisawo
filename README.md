@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Nicholas Misawo, MSc, RAI</h1>
 
 <p align="center">
-Applied AI/ML Data Scientist
+AI Solutions Architect
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@ Context Engineer • Generative AI Engineer • Machine Learning Engineer
 
 ### 👨‍💻 About Me
 
-I bring 12 years of experience working in highly regulated financial environments. I design, govern and operationalise enterprise data, analytics and AI capabilities that are scalable, secure and compliant.
+I bring 12+ years of experience working in highly regulated financial environments. I design and build governed enterprise data, analytics, and AI capabilities, with a focus on business automations that are scalable, secure, and compliant.
 
 I turn complex business and regulatory requirements into secure, production-ready solutions that improve decision-making and deliver measurable business value.
 
