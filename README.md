@@ -1,8 +1,6 @@
 <h1 align="center">Hi 👋, I'm Nicholas Misawo, MSc, RAI</h1>
 
-<p align="center">
-AI Solutions Architect
-</p>
+<h3 align="center">AI Solutions Architect</h3>
 
 <p align="center">
 Context Engineer • Generative AI Engineer • Machine Learning Engineer
